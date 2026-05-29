@@ -67,7 +67,43 @@ Rule-Based-AI-Chatbot/
 * AI-based responses
 * Web application deployment
 
----
+from datetime import datetime
+
+print("🤖 Welcome to AI Chatbot")
+print("Type 'bye' to exit\n")
+
+while True:
+
+```
+user = input("You: ").lower()
+
+if user == "hello":
+    print("Bot: Hi! Nice to meet you.")
+
+elif user == "how are you":
+    print("Bot: I am doing great!")
+
+elif user == "what is your name":
+    print("Bot: I am a Rule-Based Chatbot.")
+
+elif user == "who created you":
+    print("Bot: I was created using Python.")
+
+elif user == "time":
+    now = datetime.now()
+    print("Bot:", now.strftime("%H:%M:%S"))
+
+elif user == "tell me a joke":
+    print("Bot: Why do Python developers wear glasses? Because they can't C.")
+
+elif user == "bye":
+    print("Bot: Goodbye!")
+    break
+
+else:
+    print("Bot: Sorry, I don't understand.")
+```
+
 
 ## Author
 
